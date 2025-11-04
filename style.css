@@ -1,0 +1,380 @@
+/* ========================================
+   GLOBAL STYLES
+   ========================================
+*/
+
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Basic reset and font application */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb; /* bg-gray-50 */
+    color: #1f2937; /* text-gray-800 */
+    line-height: 1.6;
+}
+
+main {
+    min-height: 60vh;
+}
+
+/* ========================================
+   LAYOUT CONTAINER
+   ========================================
+*/
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* ========================================
+   HEADER & NAVIGATION
+   ========================================
+*/
+.header-main {
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); /* shadow-md */
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.nav-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.nav-logo {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 700;
+    color: #c53030; /* text-red-700 */
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: #4b5563; /* text-gray-600 */
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 1.5rem; /* space-x-6 */
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #c53030; /* hover:text-red-700 */
+}
+
+/* Active link style */
+.nav-links a.active {
+    color: #c53030;
+    font-weight: 700;
+}
+
+/* ========================================
+   FOOTER
+   ========================================
+*/
+.footer-main {
+    background-color: #1f2937; /* bg-gray-800 */
+    color: #d1d5db; /* text-gray-300 */
+    margin-top: 3rem;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+/* ========================================
+   UTILITY & SHARED
+   ========================================
+*/
+.page-section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.page-title {
+    font-size: 2.25rem; /* text-4xl */
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2.5rem; /* mb-10 */
+}
+
+.btn {
+    display: inline-block;
+    font-weight: 700;
+    padding: 0.75rem 2rem;
+    border-radius: 0.5rem; /* rounded-lg */
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #c53030; /* bg-red-700 */
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #a02c2c; /* hover:bg-red-800 */
+}
+
+/* ========================================
+   HOME PAGE: HERO & WELCOME
+   ========================================
+*/
+#hero {
+    height: 60vh;
+    background-image: url('https://source.unsplash.com/1600x900/?restaurant-interior,elegant');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    opacity: 0.5;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+}
+
+.hero-content h1 {
+    font-size: 3rem; /* text-5xl */
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-content .subtitle {
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 300;
+    margin-bottom: 2rem;
+}
+
+.welcome-section {
+    padding: 4rem 1rem;
+    text-align: center;
+    max-width: 800px;
+}
+
+.welcome-section h2 {
+    font-size: 2.25rem; /* text-4xl */
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.welcome-section p {
+    font-size: 1.125rem; /* text-lg */
+    color: #374151; /* text-gray-700 */
+    line-height: 1.7;
+}
+
+/* ========================================
+   MENU PAGE
+   ========================================
+*/
+.menu-grid {
+    display: grid;
+    gap: 2rem; /* gap-8 */
+    /* Default to 1 column */
+    grid-template-columns: 1fr;
+}
+
+.menu-item {
+    background-color: #ffffff;
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); /* shadow-lg */
+    overflow: hidden;
+}
+
+.menu-item-img {
+    width: 100%;
+    height: 12rem; /* h-48 */
+    object-fit: cover;
+}
+
+.menu-item-content {
+    padding: 1.5rem; /* p-6 */
+}
+
+.menu-item-content h3 {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.menu-item-content p {
+    color: #4b5563; /* text-gray-600 */
+    margin-bottom: 1rem;
+}
+
+.menu-item-price {
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 700;
+    color: #c53030; /* text-red-700 */
+}
+
+/* ========================================
+   ABOUT PAGE
+   ========================================
+*/
+.about-section {
+    max-width: 800px;
+}
+
+.about-image {
+    width: 100%;
+    height: 16rem; /* h-64 */
+    object-fit: cover;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.about-content p {
+    font-size: 1.125rem; /* text-lg */
+    color: #374151; /* text-gray-700 */
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.about-content .signature {
+    font-weight: 600;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* ========================================
+   CONTACT PAGE
+   ========================================
+*/
+.contact-grid {
+    display: grid;
+    gap: 3rem;
+    grid-template-columns: 1fr; /* Default to 1 column */
+}
+
+.contact-info h3 {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info p {
+    font-size: 1.125rem; /* text-lg */
+    color: #4b5563; /* text-gray-600 */
+    line-height: 1.7;
+}
+
+.contact-info div {
+    margin-bottom: 1.5rem;
+}
+
+.contact-form-container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.contact-form div {
+    margin-bottom: 1rem;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db; /* border-gray-300 */
+    border-radius: 0.375rem; /* rounded-md */
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #c53030;
+    box-shadow: 0 0 0 2px rgba(197, 48, 48, 0.3);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form .btn-primary {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN (Media Queries)
+   ========================================
+*/
+
+/* For tablets (min-width: 768px) */
+@media (min-width: 768px) {
+    .nav-links {
+        /* Mobile menu would go here, but for simple links, this is fine */
+    }
+
+    .hero-content h1 {
+        font-size: 3.75rem; /* md:text-6xl */
+    }
+
+    .hero-content .subtitle {
+        font-size: 1.5rem; /* md:text-2xl */
+    }
+    
+    .menu-grid {
+        /* 2 columns for tablets */
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-grid {
+        /* 2 columns for tablets */
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* For desktops (min-width: 1024px) */
+@media (min-width: 1024px) {
+    .menu-grid {
+        /* 3 columns for desktops */
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
